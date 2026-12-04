@@ -1,74 +1,56 @@
 # Merih Filiz — GitHub Profile Pack
 
-Target repository: `merihfiliz/merihfiliz`
+Hedef depo: `merihfiliz/merihfiliz` (profil deposu)
 
-## Install
+## 1. Dosyaları yükle
 
-1. Download and extract this ZIP.
-2. Upload/replace `README.md` in the root of `merihfiliz/merihfiliz`.
-3. Upload the entire `.github` folder, preserving its path:
-   `.github/workflows/*.yml`
-4. Commit to the `main` branch.
-5. Open **Settings → Actions → General → Workflow permissions** and select
-   **Read and write permissions**.
-6. Open **Actions** and run these workflows manually:
-   - Generate Contribution Arcade
-   - Generate 3D Contribution Calendar
+1. ZIP'i çıkar.
+2. `README.md` dosyasını `merihfiliz/merihfiliz` deposunun köküne yükle.
+3. ZIP içindeki `.github/workflows/` klasöründeki üç YAML dosyasını aynı klasör yapısını koruyarak yükle.
+4. `main` dalına commit et.
 
-## What works without extra secrets
+## 2. GitHub Actions yazma iznini aç
 
-- Snake animation
-- Pac-Man contribution animation
-- 3D contribution calendar
-- GitHub stats cards, language card, streak card, activity graph
-- Trophy display, visitor counter, typing headline, social links
+Depoda **Settings → Actions → General → Workflow permissions** bölümüne gir.
+**Read and write permissions** seçip kaydet.
 
-The Arcade workflow generates Snake and Pac-Man into the same `output` branch
-in one run. This is intentional: separate publishing workflows can overwrite
-each other's generated files.
+## 3. 3D takvimi çalıştır
 
-## Optional integrations requiring setup
+1. **Actions** sekmesine gir.
+2. Soldan **Generate 3D Contribution Calendar** seç.
+3. **Run workflow** düğmesine bas.
+4. İşlem yeşil tik ile tamamlanınca depoda `profile-3d-contrib/` klasörünün oluştuğunu kontrol et.
 
-### GitHub Metrics
+README'deki görsel şu dosyayı kullanır:
+`profile-3d-contrib/profile-night-rainbow.svg`
 
-Create a GitHub Personal Access Token (classic or fine-grained with the
-minimum repository/user read permissions required by the selected metrics
-plugins). Add it under:
+Eğer workflow kırmızı olursa Actions içindeki başarısız adımın hata metnini paylaş; ona göre düzeltelim.
 
-**Repository → Settings → Secrets and variables → Actions → New repository secret**
+## 4. GitHub Metrics dashboard'u çalıştır
 
-Name: `METRICS_TOKEN`
+Metrics için ayrı bir token gerekir:
 
-Then run **GitHub Metrics**. Metrics is an additional generated dashboard
-and can be embedded in README later if desired. The workflow currently
-generates the default `github-metrics.svg` in the repository root.
+1. GitHub **Settings → Developer settings → Personal access tokens** bölümünden bir token oluştur.
+2. Token'a en azından profil bilgilerini ve hedef depoyu okuyabilecek izinleri ver. Fine-grained token kullanıyorsan `merihfiliz/merihfiliz` deposunu seç; repository contents için **Read and write** izni ver.
+3. Depoda **Settings → Secrets and variables → Actions → New repository secret** yolunu aç.
+4. Secret adını tam olarak `METRICS_TOKEN` yap ve oluşturduğun token'ı değer olarak gir.
+5. **Actions → GitHub Metrics → Run workflow** ile çalıştır.
+6. İşlem başarılı olunca deponun kökünde `github-metrics.svg` dosyası oluşmalı/güncellenmeli.
 
-### WakaTime
+README bu dosyayı doğrudan çağırır. Token'ı README'ye veya herkese açık bir dosyaya yazma.
 
-Install the WakaTime editor extension and create/configure a WakaTime account.
-Add the WakaTime OAuth token as an Actions secret named:
+## 5. Katkı animasyonları (Snake + Pac-Man)
 
-`WAKATIME_API_KEY`
+**Actions → Generate Contribution Arcade → Run workflow** ile çalıştır. Başarılı olunca `output` dalı oluşur ve animasyonlar görünür.
 
-Then run **Update WakaTime Stats**. Keep these markers in README exactly:
+## Görünmeyen diğer kartlar
 
-`<!--START_SECTION:waka-->`
-`<!--END_SECTION:waka-->`
+- GitHub Stats ve Top Languages: üçüncü taraf `github-readme-stats` servisini kullanır. Bu servis zaman zaman limit veya erişim sorunu yaşayabilir.
+- Contribution Activity: üçüncü taraf `github-readme-activity-graph` servisini kullanır; GitHub Actions ayarı gerektirmez.
+- Achievements bölümünü üçüncü taraf kupa görseline bağlı kalmaması için rozetli **Focus & Highlights** alanına çevirdim. Bunlar GitHub'ın resmi başarımları değil, profil ilgi alanlarını gösteren rozetlerdir.
 
-### Spotify
+## Bilmen gerekenler
 
-Spotify "Now Playing" is not enabled in this package because it requires a
-Spotify account/app authorization flow and a separate hosting/secret setup.
-No Spotify account credentials are assumed or included.
-
-## Notes
-
-- GitHub Actions can take a few minutes on the first run.
-- The Snake and Pac-Man images will be blank/unavailable until the Arcade
-  workflow succeeds and creates the `output` branch.
-- The 3D calendar image will be unavailable until its workflow succeeds and
-  commits the `profile-3d-contrib/` folder.
-- If a workflow does not appear under Actions, confirm the workflow files are
-  committed under `.github/workflows/` on the default branch.
-- This pack does not change your GitHub repository automatically. It contains
-  files ready for you to upload.
+- Bu paket GitHub deposunu otomatik değiştirmez; dosyaları senin yüklemen gerekir.
+- Workflow'lar ilk çalıştırmada birkaç dakika sürebilir.
+- Spotify ve WakaTime bu sürüme dahil değil.

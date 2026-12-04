@@ -27,20 +27,26 @@ I build websites, digital platforms, automation tools, and practical experiments
 
 - 🚀 Currently building **[Referralmars](https://referralmars.com)**
 - 🌐 Web development & WordPress
-- ₿ Cryptocurrency & blockchain
+- <img src="https://cdn.simpleicons.org/bitcoin/F7931A" width="16" height="16" alt="Bitcoin" /> Cryptocurrency & blockchain
 - 🤖 AI tools and workflow automation
 - 🔧 Hardware experiments with Arduino and ESP32
 
 </td>
 <td width="42%" valign="top">
 
-## ⚡ Connect
+## 🌐 Find Me Online
 
-<a href="https://tr.linkedin.com/in/merih-filiz-625475224"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a><br/>
-<a href="https://x.com/merih_fethiyeli"><img src="https://img.shields.io/badge/X-111111?style=flat-square&logo=x&logoColor=white" /></a><br/>
-<a href="https://www.tiktok.com/@merihfiliz"><img src="https://img.shields.io/badge/TikTok-111111?style=flat-square&logo=tiktok&logoColor=white" /></a><br/>
-<a href="https://www.instagram.com/merhfilz/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a><br/>
-<a href="https://referralmars.com"><img src="https://img.shields.io/badge/Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+<div align="center">
+
+<a href="https://tr.linkedin.com/in/merih-filiz-625475224"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30" /></a>
+<a href="https://x.com/merih_fethiyeli"><img src="https://img.shields.io/badge/FOLLOW%20ON%20X-111111?style=for-the-badge&logo=x&logoColor=white" height="30" /></a>
+<br/>
+<a href="https://www.instagram.com/merhfilz/"><img src="https://img.shields.io/badge/INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white" height="30" /></a>
+<a href="https://www.tiktok.com/@merihfiliz"><img src="https://img.shields.io/badge/TIKTOK-111111?style=for-the-badge&logo=tiktok&logoColor=white" height="30" /></a>
+<br/><br/>
+<a href="https://referralmars.com"><img src="https://img.shields.io/badge/REFERRALMARS-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" height="30" /></a>
+
+</div>
 
 </td>
 </tr>
@@ -124,11 +130,13 @@ I build websites, digital platforms, automation tools, and practical experiments
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
-## 🏆 Achievements
+## ✨ Focus & Highlights
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=merihfiliz&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
+<img src="https://img.shields.io/badge/BUILDING-Digital%20Products-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/EXPLORING-AI%20%26%20Automation-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/INTEREST-Crypto%20%26%20Open%20Source-F7931A?style=for-the-badge" />
 
 </div>
 
@@ -136,7 +144,7 @@ I build websites, digital platforms, automation tools, and practical experiments
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=merihfiliz&bg_color=0B1020&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&hide_border=true&radius=10" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=merihfiliz&bg_color=0B1020&color=93C5FD&line=3B82F6&point=FFFFFF&area=true&hide_border=true&radius=10" width="100%" alt="GitHub contribution activity graph" />
 
 <br/>
 
