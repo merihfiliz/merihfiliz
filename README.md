@@ -1,49 +1,151 @@
-# Hello 👋 Welcome to my GitHub!, I'm Merih Filiz
-### Independent Developer | Web & Crypto Enthusiast
+```html
+<div align="center">
 
-About
-I'm an independent developer and digital creator from Türkiye, passionate about web technologies, cryptocurrency, automation, and open-source projects. I build practical tools, websites, and digital solutions with a focus on simplicity and usability.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:141E30,50:243B55,100:4776E6&text=MERIH%20FILIZ&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=INDEPENDENT%20DEVELOPER%20%7C%20DIGITAL%20CREATOR&descSize=15&descAlignY=65&animation=fadeIn" width="100%" />
 
-## Contact Me
-<p><a href="https://tr.linkedin.com/in/merih-filiz-625475224" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="merih_fethiyeli" target="_blank"><img src="https://img.shields.io/badge/X-%23000000.svg?&style=flat-square&logo=x&logoColor=white" alt="X"></a> <a href="referralmars.com" target="_blank"><img src="https://img.shields.io/badge/Website-%23FF7139.svg?&style=flat-square&logo=Firefox&logoColor=white" alt="Website"></a> <a href="merihfiliz" target="_blank"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?&style=flat-square&logo=tiktok&logoColor=white" alt="TikTok"></a> <a href="merihfiliz" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?&style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a> <a href="merhfilz" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?&style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a> </p>
+<br/>
 
-## Skills
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+Digital+Experiences;Web+Development+%26+Automation;Exploring+Crypto+%26+Blockchain;Turning+Ideas+Into+Projects" />
 
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="php" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-original.svg" alt="wordpress" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="arduino" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="esp32" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="ollama" width="40" height="40"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="ai & automation" width="40" height="40"/>&nbsp;
-</p>
+<br/><br/>
 
-## GitHub Stats
+<a href="https://referralmars.com">
+<img src="https://img.shields.io/badge/REFERRALMARS-Visit%20Website-4776E6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://buymeacoffee.com/merihfiliz">
+<img src="https://img.shields.io/badge/Support%20My%20Work-Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" />
+</a>
 
-<img src="https://github-readme-stats.vercel.app/api?username=merihfiliz&show_icons=true&count_private=true&theme=dark" alt="GitHub Statistics" />
+</div>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=merihfiliz&layout=compact&theme=dark" alt="Most used languages" />
+---
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=merihfiliz&theme=dark" alt="GitHub Streak" />
+## About Me
 
-<img src="https://profile-counter.glitch.me/merihfiliz/count.svg?" alt="visitors count" />
+I'm Merih, an independent developer and digital creator from Türkiye.
 
-## Support Me
+I enjoy building digital products, experimenting with emerging technologies, and turning ideas into practical solutions.
 
-<a href="https://www.buymeacoffee.com/buymeacoffee.com/merihfiliz"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee" /></a>
+My interests revolve around web development, cryptocurrency, automation, AI, and open-source software.
 
-## GitHub Trophies
+I believe in building things that are useful, intuitive, and made to last.
 
-<img src="https://github-profile-trophy.vercel.app/?username=merihfiliz" alt="trophy" />
+- 🌍 Based in Türkiye
+- 💻 Focused on web development and digital products
+- 🚀 Building **Referralmars**
+- ⚡ Exploring AI, automation, and blockchain technologies
+- 🔧 Always experimenting with new ideas
 
-## GitHub Activity Graph
+---
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=merihfiliz&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph" />
+## Tech Stack & Tools
 
+<div align="center">
+
+### Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql,wordpress,git,github&theme=dark&perline=9" />
+
+### Hardware & Embedded Systems
+
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
+
+### AI & Development Environment
+
+<img src="https://skillicons.dev/icons?i=vscode,linux,windows&theme=dark" />
+
+</div>
+
+---
+
+## Featured Project
+
+<div align="center">
+
+<a href="https://referralmars.com">
+<img src="https://img.shields.io/badge/REFERRALMARS-Crypto%20Referral%20Platform-141E30?style=for-the-badge&logo=bitcoin&logoColor=70A5FD" />
+</a>
+
+### Referralmars
+
+A digital platform focused on cryptocurrency exchanges, referral programs, exclusive bonuses, and useful resources for the crypto community.
+
+**Research · Content · Web Development · Cryptocurrency**
+
+<a href="https://referralmars.com">
+<img src="https://img.shields.io/badge/Explore%20Project-Visit%20Website-4776E6?style=flat-square&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=merihfiliz&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=70A5FD&icon_color=70A5FD&text_color=C9D1D9&rank_icon=github" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=merihfiliz&layout=compact&hide_border=true&bg_color=0D1117&title_color=70A5FD&text_color=C9D1D9" />
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=merihfiliz&theme=transparent&hide_border=true&ring=70A5FD&fire=70A5FD&currStreakLabel=70A5FD" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=merihfiliz&bg_color=0D1117&color=70A5FD&line=4776E6&point=FFFFFF&area=true&area_color=243B55&hide_border=true&radius=12" width="100%" />
+
+</div>
+
+---
+
+## Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=merihfiliz&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" />
+
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://tr.linkedin.com/in/merih-filiz-625475224">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://x.com/merih_fethiyeli">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+<a href="https://referralmars.com">
+<img src="https://img.shields.io/badge/Website-4776E6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://www.tiktok.com/@merihfiliz">
+<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/merhfilz/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://buymeacoffee.com/merihfiliz">
+<img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=merihfiliz&style=for-the-badge&color=4776E6&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,100:141E30&height=100&section=footer" />
+
+</div>
+```
